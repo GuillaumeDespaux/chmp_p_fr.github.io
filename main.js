@@ -76,7 +76,7 @@ const ETAPES = [
         "jury-fabrication": "https://forms.gle/X9QezsxQWC2q9jZf9",
         "jury-pizzaiolo": "https://forms.gle/QpVVzHEK24G43tDA9",
         "jury-chef": "https://forms.gle/pAkJdfm2TqyFcrVM6",
-        "pdf": "./res/2026/404.pdf",
+        "pdf": "./res/2026/Lille.pdf",
         "results": ""
         }
     },
