@@ -85,7 +85,7 @@ const ETAPES = [
         "jury-fabrication": "https://forms.gle/co5tRBFuYc9aCmDx8",
         "jury-pizzaiolo": "https://forms.gle/LyEEimf23bcQtCDUA",
         "jury-chef": "https://forms.gle/WF6AmG5VLgaP3drs8",
-        "pdf": "./res/2026/404.pdf",
+        "pdf": "./res/2026/Bdx.pdf",
         "results": ""
         }
     },    
